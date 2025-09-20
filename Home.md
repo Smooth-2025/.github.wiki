@@ -15,13 +15,13 @@ SMOOTH는 **안전한 주행 환경**을 만들기 위해 모빌리티와 데이
 
 ## 📑 Key Documents
 
-- **[Conventions](./Conventions.md)**  
+- **[Conventions](Conventions)**  
   Commit, Branch, Pull Request 규칙 등 팀 공통 개발 규칙
 
-- **[Pull Request Guide](./Pull-Request-Guide.md)**  
+- **[Pull Request Guide](Pull-Request-Guide)**  
   PR 제목/본문 작성 규칙 및 템플릿 예시
 
-- **[Issue Guide](./Issue-Guide.md)**  
+- **[Issue Guide](Issue-Guide)**  
   Epic → User Story → Task 기반 이슈 관리 및 문서화 규칙
 
 - (추가 예정) **Frontend Conventions**  
