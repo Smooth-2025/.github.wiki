@@ -31,4 +31,3 @@ SMOOTH는 **안전한 주행 환경**을 만들기 위해 모빌리티와 데이
 
 ## 🔗 Related Links
 - [GitHub Organization](https://github.com/Smooth-2025)  
-- [Project README](../README.md) (팀 프로필 리포)  
