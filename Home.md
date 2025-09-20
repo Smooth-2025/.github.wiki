@@ -1,20 +1,34 @@
-# 🏠 Team SMOOTH Wiki
+# 👋 Welcome to Team SMOOTH Wiki
 
-**Team SMOOTH**는 LG CNS Am Inspire Camp 2기에서 결성된 모빌리티 개발 팀입니다.  
-본 Wiki는 팀의 **개발 컨벤션**, **문서 관리 가이드**, 그리고 **공통 운영 규칙**을 정리하고 있습니다.  
-
-> 📌 서비스별 세부 설명은 각 리포지토리의 README를 참고하세요.  
-> 이 Wiki는 팀 공통 문서를 모아두는 공간입니다.  
+SMOOTH는 **안전한 주행 환경**을 만들기 위해 모빌리티와 데이터 기반 기술을 연구·개발하는 팀입니다.  
+차량, 도로, 사람을 연결하는 **C-ITS(Cooperative-Intelligent Transport Systems)** 기반 서비스로,  
+실시간 사고 알림, 운전자 성향 분석, 도로 위험 데이터 축적을 통해  
+더 안전하고 신뢰할 수 있는 주행 경험을 만들어가고 있습니다. 🚗
 
 ---
 
-## 📑 목차
+## 📌 About This Wiki
+이 위키는 프로젝트의 **규칙, 문서, 리소스**를 체계적으로 관리하기 위한 공간입니다.  
+팀원 누구나 참고할 수 있는 **개발 표준과 협업 가이드**를 담고 있습니다.
 
-- [Conventions](./Conventions)  
-  → 커밋 메시지, 브랜치 전략, PR 규칙  
+---
 
-- [Issue & Docs Guide](./Issue-&-Docs-Guide)  
-  → GitHub Issues를 활용한 문서/이슈 관리 방식  
+## 📑 Key Documents
 
-- [Contributing](./Contributing)  
-  → 기여 방법, PR 리뷰 프로세스  
+- **[Conventions](./Conventions.md)**  
+  Commit, Branch, Pull Request 규칙 등 팀 공통 개발 규칙
+
+- **[Pull Request Guide](./Pull-Request-Guide.md)**  
+  PR 제목/본문 작성 규칙 및 템플릿 예시
+
+- **[Issue Guide](./Issue-Guide.md)**  
+  Epic → User Story → Task 기반 이슈 관리 및 문서화 규칙
+
+- (추가 예정) **Frontend Conventions**  
+- (추가 예정) **Backend Conventions**
+
+---
+
+## 🔗 Related Links
+- [GitHub Organization](https://github.com/Smooth-2025)  
+- [Project README](../README.md) (팀 프로필 리포)  
