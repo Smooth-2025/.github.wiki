@@ -11,7 +11,7 @@
 ## 📑 목차
 
 - [Conventions](./Conventions)  
-  → 커밋 메시지, 브랜치 전략, PR 규칙, 코드 스타일  
+  → 커밋 메시지, 브랜치 전략, PR 규칙  
 
 - [Issue & Docs Guide](./Issue-&-Docs-Guide)  
   → GitHub Issues를 활용한 문서/이슈 관리 방식  
